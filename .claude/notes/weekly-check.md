@@ -1,21 +1,19 @@
 # ポートフォリオ週次点検
 
-点検日時: 2026/11/2 20:50:24
+点検日時: 2026/11/20 22:05:31
 
 ## まとめ
 
-- 未掲載のプロジェクト: 4件（うち**公開中が1件**）
+- 未掲載のプロジェクト: 2件
 - 掲載済みで更新あり: 0件
-- 公開URLの異常: 7件 / 11件中
+- 公開URLの異常: 0件 / 12件中
 
 ## 1. 未掲載のプロジェクト
 
 | プロジェクト | 最終コミット | 内容 | デプロイ設定 |
 |---|---|---|---|
-| dice-atlas | 2026-10-28 | 未参照だった旧SVGカードアート30枚を削除 | Cloudflare **公開中** https://dice-atlas.pages.dev/ |
+| welfare-workforce-insight | 2026-11-15 | 各サイトの再利用条件の確認結果を検証メモに記録 | — |
 | stretch-5min | 2026-08-08 | デザイン基準(DESIGN.md)と作業ログ(feedback.md)を追加 | — |
-| csv-tool-factory | git管理なし | — | — |
-| sns-affiliate | git管理なし | — | — |
 
 掲載する場合は、Claude Code に「◯◯をポートフォリオに追加して」と伝えてください。
 載せないものは `.claude/portfolio-watch.json` の `ignore` に足すと、次回から出なくなります。
@@ -26,17 +24,7 @@
 
 ## 3. 公開URLの死活
 
-**異常あり。ポートフォリオから、動かないものへリンクしている可能性があります。**
-
-| URL | 結果 |
-|---|---|
-| https://aura-profile-omega.vercel.app | タイムアウト |
-| https://business-philosophy-app.vercel.app | タイムアウト |
-| https://forms.gle/5zDJKCf65zTAAGA76 | タイムアウト |
-| https://medical-exam-pwa.vercel.app/ | タイムアウト |
-| https://noctave-jet.vercel.app/ | タイムアウト |
-| https://picnic-shade.vercel.app/ | タイムアウト |
-| https://stock-compass-ai.vercel.app/ | タイムアウト |
+12件すべて正常（200）。
 
 ---
 
@@ -44,18 +32,19 @@
 
 | プロジェクト | 最終コミット | 扱い |
 |---|---|---|
+| barrierfree-transfer | 2026-11-03 | 05 バリアフリー乗換ガイド（デモ） |
 | bijutsu-lab | 2026-11-02 | 10 美術史ラボ（随時調整中） |
-| barrierfree-transfer | 2026-10-28 | 05 バリアフリー乗換ガイド（デモ） |
+| dice-atlas | 2026-10-28 | 11 DICE ATLAS |
 | picnic-shade | 2026-10-22 | 04 木陰ピクニック |
 | noctave | 2026-10-18 | 02 Noctave |
 | aura-profile | 2026-09-12 | 01 aura. |
 | okuriba | 2026-09-05 | 03 Okuriba |
-| ai-diet-coach | 2026-06-20 | 12 AIパーソナルコーチ（開発中） |
+| ai-diet-coach | 2026-06-20 | 13 AIパーソナルコーチ（開発中） |
 | stock-compass-ai | 2026-06-19 | 07 StockAIコンパス |
 | medical-exam-pwa | 2026-06-18 | 06 医療経営士試験対策PWA |
 | aurora-memoria | 2026-06-13 | 08 Aurora Memoria |
 | business-philosophy-app | 2026-06-13 | 09 哲学ビジネス相談室（随時調整中） |
-| household-pwa | 2026-05-24 | 11 家計簿PWA（停止中） |
-| saeru | — | 13 saeru（開発中） |
+| household-pwa | 2026-05-24 | 12 家計簿PWA（停止中） |
+| saeru | — | 14 saeru（開発中） |
 
 </details>
